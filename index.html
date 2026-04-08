@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Scents | Premium Niche & Luxury Fragrance Guide</title>
+    <meta name="description" content="Explore the world of luxury perfumery. Discover your signature scent with our curated collections and expert guides.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand" id="nav-home-brand">
+                LUXE <span class="text-gold">SCENTS</span>
+            </div>
+            
+            <div class="nav-links">
+                <button data-page="home" class="nav-link active">Home</button>
+                <button data-page="collection" class="nav-link">Collection</button>
+                <button data-page="guide" class="nav-link">Guide</button>
+                <button data-page="journal" class="nav-link">Journal</button>
+                <button data-page="contact" class="btn-outline btn-contact">Contact</button>
+            </div>
+
+            <button id="mobile-menu-btn" class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <button data-page="home">Home</button>
+        <button data-page="collection">Collection</button>
+        <button data-page="guide">Guide</button>
+        <button data-page="journal">Journal</button>
+        <button data-page="contact">Contact</button>
+    </div>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-wrapper">
+        
+        <!-- ================= HOME PAGE ================= -->
+        <section id="home" class="page-content active">
+            
+            <!-- Hero -->
+            <div class="hero">
+                <div class="hero-bg" style="background-image: url('/assets/images/hero.png');"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="section-subtitle gold-reveal">The Essence of Elegance</span>
+                    <h1 class="hero-title">Discover Your <br/><span>Signature Scent</span></h1>
+                    <p class="hero-description">Curating the world's most exquisite niche fragrances. A guide to luxury, sophistication, and olfactory art.</p>
+                    <div class="hero-btns">
+                        <button data-page="collection" class="btn-gold">Explore Collection</button>
+                        <button data-page="guide" class="btn-outline">Read the Guide</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="section bg-main">
+                <div class="container grid-3">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i data-lucide="gem"></i></div>
+                        <h3 class="font-serif">Authentic Luxury</h3>
+                        <p>We review only genuine, high-end fragrances from world-renowned houses.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i data-lucide="heart"></i></div>
+                        <h3 class="font-serif">Curated Selection</h3>
+                        <p>Hand-picked scents that stand out for their longevity and sillage.</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i data-lucide="sparkles"></i></div>
+                        <h3 class="font-serif">Expert Guides</h3>
+                        <p>Learn the art of layering and understanding notes to build your collection.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Section -->
+            <div class="section bg-black text-center">
+                <div class="container">
+                    <span class="section-subtitle">The Experience</span>
+                    <h2 class="section-title">The Art of Perfumery</h2>
+                    <div class="divider"></div>
+                    <p class="text-muted max-w-600">Watch as master perfumers source the rarest ingredients from around the world to craft your next signature scent.</p>
+                    
+                    <div class="video-wrap reveal-up" id="video-container">
+                        <video id="perfume-video" loop muted playsinline poster="">
+                            <source src="make_a_video_of_LUXE_SCENTS_wi.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="play-btn" id="play-video-btn">
+                            <i data-lucide="play" id="play-icon" style="margin-left: 5px;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile App Promo -->
+            <div class="section bg-sec">
+                <div class="container grid-2">
+                    <div class="app-img-container reveal-left">
+                        <div class="app-glow"></div>
+                        <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?q=80&w=1000&auto=format&fit=crop" class="app-img" alt="Mobile App">
+                    </div>
+                    <div class="reveal-right">
+                        <span class="section-subtitle">Mobile Exclusives</span>
+                        <h2 class="section-title">Take Luxe Scents Everywhere</h2>
+                        <p class="text-muted mb-30 fs-18">Download our mobile app to virtually try on scent profiles, access app-only flash sales, and manage your luxury collection.</p>
+                        
+                        <div class="app-btns">
+                            <button class="app-btn">
+                                <i data-lucide="apple"></i>
+                                <div class="app-btn-text">
+                                    <span>Download on the</span>
+                                    <strong>App Store</strong>
+                                </div>
+                            </button>
+                            <button class="app-btn dark">
+                                <i data-lucide="smartphone"></i>
+                                <div class="app-btn-text">
+                                    <span>GET IT ON</span>
+                                    <strong>Google Play</strong>
+                                </div>
+                            </button>
+                        </div>
+                        
+                        <div class="sms-vip-club">
+                            <h3 class="font-serif mb-10">Join our SMS VIP Club</h3>
+                            <p class="text-muted fs-14 mb-20">Get early access to niche drops and exclusive restock alerts sent directly to your phone.</p>
+                            <form class="subscribe-form" id="sms-form">
+                                <input type="tel" placeholder="+1 (555) 000-0000" class="form-control" required>
+                                <button type="submit" class="btn-gold">Text Me</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="section bg-black text-center">
+                <div class="container">
+                    <h2 class="font-serif fs-32 mb-15">Join the Inner Circle</h2>
+                    <p class="text-muted mb-30">Subscribe to receive exclusive reviews and luxury giveaways.</p>
+                    <form class="subscribe-form center-form" id="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" class="form-control" required>
+                        <button type="submit" class="btn-gold">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ================= COLLECTION PAGE ================= -->
+        <section id="collection" class="page-content">
+            <div class="section bg-main">
+                <div class="container">
+                    <div class="text-center mb-60">
+                        <span class="section-subtitle">Shop</span>
+                        <h2 class="section-title">The Curated Collection</h2>
+                        <div class="divider"></div>
+                        <p class="text-muted max-w-600">Discover our selection of the season's most evocative scents. Each fragrance is chosen for proportions, character, and lasting impression.</p>
+                    </div>
+
+                    <div class="grid-3">
+                        <!-- Product 1 -->
+                        <div class="product-card reveal">
+                            <div class="product-img">
+                                <img src="/assets/images/byredo.png" alt="Byredo Gypsy Water">
+                                <div class="badge gold">Best Seller</div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-brand">Byredo</span>
+                                <h3 class="product-title font-serif">Gypsy Water</h3>
+                                <div class="product-price-row">
+                                    <span class="price">$135.00</span>
+                                    <button class="btn-buy">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-card reveal">
+                            <div class="product-img">
+                                <img src="/assets/images/tomford.png" alt="Tom Ford Oud Wood">
+                            </div>
+                            <div class="product-info">
+                                <span class="product-brand">Tom Ford</span>
+                                <h3 class="product-title font-serif">Oud Wood</h3>
+                                <div class="product-price-row">
+                                    <span class="price">$215.00</span>
+                                    <button class="btn-buy">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="product-card reveal">
+                            <div class="product-img">
+                                <img src="/assets/images/mfk.png" alt="Baccarat Rouge 540">
+                                <div class="badge white">Editor's Pick</div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-brand">Maison Francis Kurkdjian</span>
+                                <h3 class="product-title font-serif">Baccarat Rouge 540</h3>
+                                <div class="product-price-row">
+                                    <span class="price">$325.00</span>
+                                    <button class="btn-buy">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= GUIDE PAGE ================= -->
+        <section id="guide" class="page-content">
+            <div class="section bg-main">
+                <div class="container guide-content">
+                    <div class="text-center mb-50">
+                        <span class="section-subtitle">Featured Guide</span>
+                        <h1 class="font-serif guide-main-title">Unveiling Luxe Scents: The Ultimate Guide to Finding Your Signature Luxury Fragrance</h1>
+                    </div>
+        
+                    <p class="lead">Welcome to the world of <strong>Luxe Scents</strong>, where perfume is more than just an accessory—it is an invisible aura that announces your presence and lingers in your absence.</p>
+                    
+                    <div class="toc-box">
+                        <h3 class="font-serif mb-25">In This Guide We Cover:</h3>
+                        <div class="toc-item">
+                            <h4><span>01.</span> Decoding the Fragrance Pyramid</h4>
+                            <p>Top, Heart, and Base notes explained.</p>
+                        </div>
+                        <div class="toc-item">
+                            <h4><span>02.</span> Designer vs. Niche Perfumes</h4>
+                            <p>Understanding Mass Appeal vs. Artistic Expression.</p>
+                        </div>
+                        <div class="toc-item">
+                            <h4><span>03.</span> Long Lasting Luxury Perfumes</h4>
+                            <p>Powerhouse florals, deep woody signatures, and sweet spicy scents.</p>
+                        </div>
+                    </div>
+
+                    <h2>Decoding the Fragrance Pyramid</h2>
+                    <p>Understanding a perfume's structure is key to finding a scent you love. Every luxury fragrance is built on a pyramid of notes that evaporate at different speeds.</p>
+                    <ul class="guide-list">
+                        <li><strong>Top Notes:</strong> The first impression. Usually citrus or fresh herbs. They evaporate quickly within the first 15 minutes.</li>
+                        <li><strong>Heart Notes:</strong> The core of the fragrance. Often florals or warm spices that emerge after 20 minutes and linger for a few hours.</li>
+                        <li><strong>Base Notes:</strong> The dry down. These are the rich woods, musk, and vanilla notes that anchor the perfume and last all day on the skin.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= JOURNAL PAGE ================= -->
+        <section id="journal" class="page-content">
+             <div class="section bg-main">
+                <div class="container">
+                    <div class="text-center mb-60">
+                        <span class="section-subtitle">Journal</span>
+                        <h2 class="section-title">The Scent Journal</h2>
+                        <div class="divider"></div>
+                    </div>
+        
+                    <!-- Article -->
+                    <article class="article-card reveal-up">
+                        <div class="article-img">
+                            <img src="https://images.unsplash.com/photo-1583445095369-9c651e7e5d34?q=80&w=1000&auto=format&fit=crop" alt="Perfume Spraying">
+                        </div>
+                        <div class="article-info">
+                            <span class="article-cat">Guides</span>
+                            <h3 class="article-title font-serif">How to Make Your Perfume Last All Day</h3>
+                            <p class="article-desc">Discover the moisturizing secrets and pulse point hacks that keep your fragrance smelling fresh from morning to night without having to constantly re-apply.</p>
+                            <a href="#" class="read-more">Read More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT PAGE ================= -->
+        <section id="contact" class="page-content">
+             <div class="section bg-main contact-wrap flex-center">
+                <div class="container grid-2 w-full">
+                    <div class="reveal-left">
+                        <span class="section-subtitle">Get in Touch</span>
+                        <h2 class="section-title">Contact Us</h2>
+                        <p class="text-muted mb-40 fs-18">Have a question about a specific fragrance? Want to collaborate or request a review? We'd love to hear from you.</p>
+                        
+                        <div class="contact-info-item">
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <h4 class="info-label">Email</h4>
+                                <p class="text-muted">contact@luxescents.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-box reveal-right">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label>Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Message</label>
+                                <textarea class="form-control" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-gold w-full">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer"> 
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <span class="footer-brand font-serif">LUXE <span class="text-gold">SCENTS</span></span>
+                    <p class="text-muted fs-14">Luxe Scents is a premier destination for fragrance enthusiasts, offering curated reviews and guides on the world's most luxurious perfumes.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><button class="footer-link" data-page="home">Home</button></li>
+                        <li><button class="footer-link" data-page="collection">Best Sellers</button></li>
+                        <li><button class="footer-link" data-page="contact">Contact Us</button></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <a href="mailto:contact@luxescents.com" class="footer-contact">
+                        <i data-lucide="mail"></i> contact@luxescents.com
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxe Scents. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        
+        <!-- Chat Window -->
+        <div id="chatbot-window" class="chat-window">
+            <div class="chat-header">
+                <div class="chat-title-area">
+                    <div class="chat-avatar"><i data-lucide="sparkles"></i></div>
+                    <div>
+                        <h3 class="chat-title">Luxe Concierge</h3>
+                        <div class="chat-status">
+                            <span class="status-dot"></span> Online
+                        </div>
+                    </div>
+                </div>
+                <button id="chat-close-btn" class="chat-close"><i data-lucide="x"></i></button>
+            </div>
+            
+            <div id="chat-messages" class="chat-messages">
+                <div class="msg-wrap bot">
+                    <div class="msg-bubble">Welcome to Luxe Scents! I am your virtual fragrance concierge. How can I assist you in finding your perfect scent today?</div>
+                    <span class="msg-time">Just now</span>
+                </div>
+            </div>
+            
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type a message..." class="chat-input">
+                <button id="chat-send-btn" class="chat-send"><i data-lucide="send"></i></button>
+            </div>
+        </div>
+
+        <!-- Chat FAB -->
+        <button id="chat-toggle-btn" class="chat-toggle-btn">
+            <i data-lucide="message-square"></i>
+            <span class="chat-dot"></span>
+        </button>
+    </div>
+
+    <!-- Mobile App Banner -->
+    <div id="mobile-app-banner" class="mobile-banner">
+        <div class="mb-info">
+            <div class="mb-icon"><i data-lucide="gem"></i></div>
+            <div class="mb-text">
+                <strong>Luxe Scents App</strong>
+                <span>Free - Mobile Exclusive Deals</span>
+            </div>
+        </div>
+        <div class="mb-actions">
+            <button class="mb-btn">GET</button>
+            <button id="close-app-banner" class="mb-close"><i data-lucide="x"></i></button>
+        </div>
+    </div>
+
+    <!-- SMS Modal -->
+    <div id="sms-modal" class="modal-backdrop">
+        <div class="modal">
+            <button id="close-sms-modal" class="modal-close"><i data-lucide="x"></i></button>
+            <div class="modal-img"></div>
+            <div class="modal-content">
+                <span class="section-subtitle">Unlock 15% Off</span>
+                <h3 class="font-serif luxury-modal-title">Join the VIP Text Club</h3>
+                <p class="text-muted fs-14 mb-25">Be the first to know about rare niche restocks, exclusive sales, and get 15% off your first app purchase.</p>
+                <form id="modal-sms-form" class="flex-col gap-15">
+                    <input type="tel" placeholder="Mobile Number" required class="form-control">
+                    <button type="submit" class="btn-gold w-full">Send My VIP Code</button>
+                </form>
+                <p class="modal-disclaimer">By signing up, you agree to receive automated marketing text messages from Luxe Scents. Consent is not a condition of purchase.</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
